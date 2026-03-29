@@ -1,3 +1,7 @@
 .DS_Store
 Thumbs.db
 .vercel
+
+# Office lock / temp files
+~$*
+*.tmp
